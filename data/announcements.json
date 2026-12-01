@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T17:05:52.117Z",
+  "updatedAt": "2026-12-01T07:46:45.369Z",
   "items": [
     {
       "id": "andrzejki-na-wydziale-filologicznym",
@@ -25,6 +25,18 @@
         "filolog"
       ],
       "firstSeen": "2026-11-27T15:15:55.485Z"
+    },
+    {
+      "id": "osiedbamy-w-grudniu-warsztaty-psychoedukacyjne",
+      "title": "#osiędbamy w grudniu. Warsztaty psychoedukacyjne",
+      "excerpt": "A gdyby w tym roku zostać swoim własnym Mikołajem? Zapraszamy do CWiD na spotkania pełne praktycznej wiedzy. To prezent, który może zaowocować większym spokojem, lepszym samopoczuciem i nowymi…",
+      "date": "2026-11-30",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/osiedbamy-w-grudniu-warsztaty-psychoedukacyjne",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-01T07:46:45.356Z"
     },
     {
       "id": "10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
@@ -1435,18 +1447,6 @@
       "date": "2026-09-10",
       "category": "Wydział Ekonomiczno-Socjologiczny",
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/spotkanie-autorskie-z-z-bartoszem-skrobiszem-wokol-ksiazki-jak-wytresowac-polaka-w-ramach-cyklu-eksocczyta-literatura-faktu-na-eksocu",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "obrona-coraz-blizej-sprawdz-dane-do-dyplomu-zanim-bedzie-za-pozno-2",
-      "title": "Obrona coraz bliżej? Sprawdź dane do dyplomu, zanim będzie za późno!",
-      "excerpt": "Końcówka studiów to czas oddawania prac, stresu przed obroną i odliczania dni do upragnionego dyplomu. W tym wszystkim łatwo przeoczyć jedną ważną rzecz: dane, które znajdą się na dyplomie. A uwierz…",
-      "date": "2026-07-03",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/obrona-coraz-blizej-sprawdz-dane-do-dyplomu-zanim-bedzie-za-pozno-2",
       "faculties": [
         "eksoc"
       ],
