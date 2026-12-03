@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T05:54:29.273Z",
+  "updatedAt": "2026-12-03T10:21:44.418Z",
   "items": [
+    {
+      "id": "zmalujmy-cos-na-swieta-spotkanie-integracyjne-dla-studentow-wydzialu-filologicznego",
+      "title": "Zmalujmy coś na święta! Spotkanie integracyjne dla studentów Wydziału Filologicznego",
+      "excerpt": "Macie ochotę na chwilę oddechu w przedświątecznym biegu? W czwartek 10 grudnia o 18:30 spotykamy się w sali 0.33 na świątecznej integracji studentów Wydziału Filologicznego UŁ. Będziemy wspólnie…",
+      "date": "2026-12-10",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zmalujmy-cos-na-swieta-spotkanie-integracyjne-dla-studentow-wydzialu-filologicznego",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
+      "title": "10 lat spotkań, które zostają z nami na dłużej: ruszyła kolejna edycja „Gościa na Gwiazdkę”",
+      "excerpt": "Jesteś częścią społeczności UniLodz? Wiesz, że święta to czas radości i otwartych serc? Zgłoś się! W tym roku już po raz dziesiąty zapraszamy wszystkich członków i członkinie naszej społeczności do…",
+      "date": "2026-12-03",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-11-23T16:08:46.545Z"
+    },
     {
       "id": "andrzejki-na-wydziale-filologicznym",
       "title": "Andrzejki na Wydziale Filologicznym!",
@@ -15,16 +39,124 @@
       "firstSeen": "2026-11-27T15:15:55.485Z"
     },
     {
+      "id": "default-0fdc5e2e49dae374cb22507736fd39be",
+      "title": "Szkolenie: Wstęp do Portalu Geostatystycznego Urząd Statystyczny w Łodzi - środa 9.12.2026",
+      "excerpt": "Wydziałowe Centrum Szkoleń i Praktyk Zawodowych zaprasza do udziału w szkoleniu. Tytuł szkolenia: Wstęp do Portalu Geostatystycznego – narzędzia do przestrzennej wizualizacji danych…",
+      "date": "2026-12-02",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/default-0fdc5e2e49dae374cb22507736fd39be",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
       "id": "ferdydurke-po-wietnamsku-studentka-filologa-przetlumaczyla-powiesc-gombrowicza",
       "title": "„Ferdydurke” po wietnamsku. Studentka Filologa przetłumaczyła powieść Gombrowicza",
       "excerpt": "Truong Thu Ha, studentka polonistyki na Wydziale Filologicznym, przetłumaczyła „Ferdydurke” Witolda Gombrowicza na język wietnamski. To pierwsze dzieło pisarza, które ukazało się w tym języku, a…",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "category": "Wydział Filologiczny",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/ferdydurke-po-wietnamsku-studentka-filologa-przetlumaczyla-powiesc-gombrowicza",
       "faculties": [
         "filolog"
       ],
       "firstSeen": "2026-12-02T05:54:29.257Z"
+    },
+    {
+      "id": "jak-pisac-prace-naukowe-szkolenie-skn-paradygmat",
+      "title": "Jak pisać prace naukowe? - Szkolenie SKN Paradygmat",
+      "excerpt": "Tworzenie pracy naukowej nie musi być trudne. Niezależnie od tego, czy dopiero rozpoczynasz swoją przygodę ze studiami, czy masz już pierwsze doświadczenia w tworzeniu tekstów akademickich, warto…",
+      "date": "2026-12-02",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/jak-pisac-prace-naukowe-szkolenie-skn-paradygmat",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "kultura-w-dobrej-cenie-grudniowe-kody-rabatowe-dla-spolecznosci-unilodz",
+      "title": "Kultura w dobrej cenie. Grudniowe kody rabatowe dla społeczności UniLodz",
+      "excerpt": "Studiujesz, doktoryzujesz się lub pracujesz na Uniwersytecie Łódzkim? Sprawdź, na które grudniowe spektakle, seanse i koncerty możesz kupić bilet ze zniżką. Tym razem wśród propozycji są m.in.…",
+      "date": "2026-12-02",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/kultura-w-dobrej-cenie-grudniowe-kody-rabatowe-dla-spolecznosci-unilodz",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "nabor-na-wyjazd-w-ramach-blended-intensive-programme-uniwersytet-w-ioanninie-grecja",
+      "title": "Nabór na wyjazd w ramach Blended Intensive Programme Uniwersytet w Ioanninie (Grecja)",
+      "excerpt": "Ogłaszamy nabór do wyjazdu na Blended Intensive Programme na Uniwersytecie w Ioanninie (północna Grecja) zatytułowany The reception of ancient Greek and Latin literature in contemporary European and…",
+      "date": "2026-12-02",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/nabor-na-wyjazd-w-ramach-blended-intensive-programme-uniwersytet-w-ioanninie-grecja",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "nauka-i-sport-lubimy-takie-polaczenia-rusza-nabor-do-narodowej-reprezentacji-akademickiej-vii-sprawdz-szczegoly",
+      "title": "Nauka i sport? Lubimy takie połączenia! Zbliża się koniec naboru do Narodowej Reprezentacji Akademickiej VII – sprawdź szczegóły",
+      "excerpt": "Na co dzień łączysz naukę z treningami i nie chcesz rezygnować z żadnej z tych rzeczy? W takim razie program Narodowa Reprezentacja Akademicka VII jest właśnie dla Ciebie! Nie musisz z niczego…",
+      "date": "2026-12-02",
+      "category": "Uniwersytet",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/nauka-i-sport-lubimy-takie-polaczenia-rusza-nabor-do-narodowej-reprezentacji-akademickiej-vii-sprawdz-szczegoly",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-11-25T15:46:07.687Z"
+    },
+    {
+      "id": "szkolenie-zasoby-i-funkcjonalnosci-banku-danych-lokalnych-gus-czwartek-10122026",
+      "title": "Szkolenie: Zasoby i funkcjonalności Banku Danych Lokalnych GUS - czwartek 10.12.2026",
+      "excerpt": "Wydziałowe Centrum Szkoleń i Praktyk Zawodowych zaprasza do udziału w szkoleniu. Tytuł szkolenia: Zasoby i funkcjonalności Banku Danych Lokalnych GUS (BDL) - Urząd Statystyczny w Łodzi Miejsce…",
+      "date": "2026-12-02",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/szkolenie-zasoby-i-funkcjonalnosci-banku-danych-lokalnych-gus-czwartek-10122026",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "twoje-potrzeby-maja-znaczenie-ankieta-na-temat-wsparcia-osob-studiujacych-w-ul",
+      "title": "Twoje potrzeby mają znaczenie – ankieta na temat wsparcia osób studiujących w UŁ",
+      "excerpt": "Pomóż nam tworzyć wsparcie, które odpowie na Wasze realne potrzeby. Wypełnij anonimową ankietę (potrwa to 5-10 minut).",
+      "date": "2026-12-02",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/twoje-potrzeby-maja-znaczenie-ankieta-na-temat-wsparcia-osob-studiujacych-w-ul",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "zamkniecie-parkingu-w-dniu-5122026",
+      "title": "Zamknięcie parkingu w dniu 5.12.2026",
+      "excerpt": "W związku z obchodami „Gali Absolwentów” w dniu 05.12. 2026r. (sobota) parking dla studentów studiów niestacjonarnych oraz słuchaczy studiów podyplomowych będzie zamknięty. Za utrudnienia serdecznie…",
+      "date": "2026-12-02",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/zamkniecie-parkingu-w-dniu-5122026",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "zbiorka-ksiazek-dla-polskiej-szkoly-w-sydney",
+      "title": "Zbiórka książek dla polskiej szkoły w Sydney",
+      "excerpt": "W dniach od 3 do 20 grudnia na Wydziale Filologicznym Uniwersytetu Łódzkiego prowadzona będzie zbiórka książek dla polskiej szkoły w Sydney (Liverpool Polish Saturday School). Celem inicjatywy jest…",
+      "date": "2026-12-02",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zbiorka-ksiazek-dla-polskiej-szkoly-w-sydney",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
     },
     {
       "id": "nowi-czlonkowie-wydzialowej-rady-biznesu-landi-i-taps-railway-solutions",
@@ -75,18 +207,6 @@
       "firstSeen": "2026-11-27T15:15:55.485Z"
     },
     {
-      "id": "10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
-      "title": "10 lat spotkań, które zostają z nami na dłużej: ruszyła kolejna edycja „Gościa na Gwiazdkę”",
-      "excerpt": "Jesteś częścią społeczności UniLodz? Wiesz, że święta to czas radości i otwartych serc? Zgłoś się! W tym roku już po raz dziesiąty zapraszamy wszystkich członków i członkinie naszej społeczności do…",
-      "date": "2026-11-27",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-23T16:08:46.545Z"
-    },
-    {
       "id": "czy-szkolny-teatr-moze-osiagnac-poziom-profesjonalnej-sztuki-spektakl-i-spotkanie-z-teatrem-na-drabinie",
       "title": "Czy szkolny teatr może osiągnąć poziom profesjonalnej sztuki? Spektakl i spotkanie z Teatrem „Na drabinie”",
       "excerpt": "27 listopada o godz. 15:00 w sali teatralnej (-12) na Wydziale Filologicznym odbędzie się wyjątkowe spotkanie z Teatrem „Na drabinie” i spektaklem „Z niewinności”, który zdobył II miejsce podczas…",
@@ -109,18 +229,6 @@
         "filolog"
       ],
       "firstSeen": "2026-11-30T17:05:52.005Z"
-    },
-    {
-      "id": "nauka-i-sport-lubimy-takie-polaczenia-rusza-nabor-do-narodowej-reprezentacji-akademickiej-vii-sprawdz-szczegoly",
-      "title": "Nauka i sport? Lubimy takie połączenia! Rusza nabór do Narodowej Reprezentacji Akademickiej VII – sprawdź szczegóły",
-      "excerpt": "Na co dzień łączysz naukę z treningami i nie chcesz rezygnować z żadnej z tych rzeczy? W takim razie program Narodowa Reprezentacja Akademicka VII jest właśnie dla Ciebie! Nie musisz z niczego…",
-      "date": "2026-11-27",
-      "category": "Uniwersytet",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/nauka-i-sport-lubimy-takie-polaczenia-rusza-nabor-do-narodowej-reprezentacji-akademickiej-vii-sprawdz-szczegoly",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-25T15:46:07.687Z"
     },
     {
       "id": "no-pain-no-gain-niekoniecznie-czyli-warsztaty-antystresowe-w-unilodz",
@@ -631,7 +739,7 @@
     },
     {
       "id": "szkolenie-wstep-do-portalu-geostatystycznego-urzad-statystyczny-w-lodzi-piatek-20112026",
-      "title": "Szkolenie: Wstęp do Portalu Geostatystycznego Urząd Statystyczny w Łodzi - piątek 20.11.2026",
+      "title": "Szkolenie: Wstęp do Portalu Geostatystycznego Urząd Statystyczny w Łodzi - środa 09.12.2026",
       "excerpt": "Wydziałowe Centrum Szkoleń i Praktyk Zawodowych zaprasza do udziału w szkoleniu. Tytuł szkolenia: Wstęp do Portalu Geostatystycznego – narzędzia do przestrzennej wizualizacji danych…",
       "date": "2026-11-09",
       "category": "Wydział Ekonomiczno-Socjologiczny",
@@ -1339,114 +1447,6 @@
       "date": "2026-10-12",
       "category": "Wydział Ekonomiczno-Socjologiczny",
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/wymiana-studencka-national-dong-hwa-university",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "konkurs-dla-spolecznosci-eksocu",
-      "title": "Konkurs dla społeczności EkSocu",
-      "excerpt": "W imieniu Kolegium Dziekańskiego zapraszamy osoby pracujące i studiujące na Wydziale Ekonomiczno-Socjologicznym UŁ do wspólnej zabawy w typowanie tegorocznych laureatów Nagrody Banku Szwecji im.…",
-      "date": "2026-10-08",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/konkurs-dla-spolecznosci-eksocu",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "godziny-rektorskie-14-pazdziernika-z-okazji-dnia-edukacji-narodowej",
-      "title": "Godziny rektorskie 14 października z okazji Dnia Edukacji Narodowej",
-      "excerpt": "Z okazji Dnia Edukacji Narodowej, 14 października 2026 r. od godz. 13.00 będą obowiązywać godziny rektorskie we wszystkich jednostkach organizacyjnych Uniwersytetu Łódzkiego.",
-      "date": "2026-10-07",
-      "category": "Uniwersytet",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/godziny-rektorskie-14-pazdziernika-z-okazji-dnia-edukacji-narodowej",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "jak-oceniasz-rekrutacje-na-unilodz-podziel-sie-z-nami-opinia",
-      "title": "Jak oceniasz rekrutację na UniLodz? Podziel się z nami opinią",
-      "excerpt": "Rozpoczęcie studiów to nowy etap i sporo informacji, które trzeba przyswoić. Dlatego chcemy sprawdzić, jak z perspektywy nowych osób studiujących wyglądał proces rekrutacji na Wydział…",
-      "date": "2026-10-07",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/jak-oceniasz-rekrutacje-na-unilodz-podziel-sie-z-nami-opinia",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "nagrody-rektora-dla-osob-studiujacych-na-unilodz-przyznane",
-      "title": "Nagrody Rektora dla osób studiujących na UniLodz przyznane!",
-      "excerpt": "Osoby studiujące na UniLodz to ludzie zaangażowani w życie uczelni i działalność naukową. To osoby, które są aktywne i chętne do działania. Dlatego to doceniamy!",
-      "date": "2026-10-06",
-      "category": "Uniwersytet",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/nagrody-rektora-dla-osob-studiujacych-na-unilodz-przyznane",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "aplikuj-o-stypendium-ministra-za-znaczace-osiagniecia-dla-studentow",
-      "title": "Aplikuj o stypendium ministra za znaczące osiągnięcia dla studentów",
-      "excerpt": "Wniosek o stypendium ministra za znaczące osiągnięcia dla studentów generowany jest przez koordynatora, przy współpracy z wnioskodawcą (studentem). Aby otrzymać uprawnienia „redaktora pomocniczego”,…",
-      "date": "2026-10-05",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/aplikuj-o-stypendium-ministra-za-znaczace-osiagniecia-dla-studentow",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "osiedbamy-na-start-warsztaty-psychoedukacyjne-dla-osob-studiujacych-i-doktoryzujacych-sie-w-ul",
-      "title": "#Osiędbamy na start. Warsztaty psychoedukacyjne dla osób studiujących i doktoryzujących się w UŁ",
-      "excerpt": "W nowy rok akademicki wejdź z troską nie tylko o swoje wykształcenie, ale także o swoje zdrowie psychiczne. Z okazji Światowego Dnia Zdrowia Psychicznego zapraszamy na zajęcia psychoedukacyjne pełne…",
-      "date": "2026-10-02",
-      "category": "Uniwersytet",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/osiedbamy-na-start-warsztaty-psychoedukacyjne-dla-osob-studiujacych-i-doktoryzujacych-sie-w-ul",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "pazdziernikowe-soboty-w-biblio",
-      "title": "Październikowe soboty w Biblio!",
-      "excerpt": "Zapraszamy do Biblioteki EkSoc w soboty: 10 i 24 października w godzinach 9.00-15.00",
-      "date": "2026-09-30",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/pazdziernikowe-soboty-w-biblio",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "hackathon-future-smart-city-2026-zapisy-do-7-pazdziernika-2026",
-      "title": "Hackathon Future Smart City 2026 – zapisy do 7 października 2026",
-      "excerpt": "Wszystkim licealistom i studentom polecamy udział w ogólnopolskim Hackathonie Future Smart City 2026, którego organizatorem jest Fundacja Uniwersytetu Łódzkiego. Zapisy trwają do 7 października 2026.",
-      "date": "2026-09-28",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/hackathon-future-smart-city-2026-zapisy-do-7-pazdziernika-2026",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "unic-summer-course-migrations-local-consequences-of-global-movements-1",
-      "title": "UNIC Summer Course 'Migrations – Local Consequences of Global Movements'.",
-      "excerpt": "W dniach 7-11 września 2026 roku na Wydziale Ekonomiczno-Socjologicznym Uniwersytetu Łódzkiego odbyła się część stacjonarna międzynarodowego kursu letniego 2026 UNIC Summer Course 'Migrations – Local…",
-      "date": "2026-09-22",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/unic-summer-course-migrations-local-consequences-of-global-movements-1",
       "faculties": [
         "eksoc"
       ],
