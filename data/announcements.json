@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T10:21:44.418Z",
+  "updatedAt": "2026-12-04T07:20:13.380Z",
   "items": [
     {
       "id": "zmalujmy-cos-na-swieta-spotkanie-integracyjne-dla-studentow-wydzialu-filologicznego",
@@ -25,6 +25,30 @@
         "filolog"
       ],
       "firstSeen": "2026-11-23T16:08:46.545Z"
+    },
+    {
+      "id": "biblioteka-wf-czynna-w-sobote-5-grudnia-br",
+      "title": "Biblioteka WF czynna w sobotę 5 grudnia br.",
+      "excerpt": "Informujemy, że w najbliższą sobotę 5 grudnia br. Biblioteka Wydziału Filologicznego UŁ będzie czynna w godz. 9.00 - 15.00.",
+      "date": "2026-12-03",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/biblioteka-wf-czynna-w-sobote-5-grudnia-br",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-04T07:20:13.362Z"
+    },
+    {
+      "id": "zbiorka-ksiazek-dla-polskiej-szkoly-w-sydney",
+      "title": "Zbiórka książek dla polskiej szkoły w Sydney",
+      "excerpt": "W dniach od 3 do 20 grudnia na Wydziale Filologicznym Uniwersytetu Łódzkiego prowadzona będzie zbiórka książek dla polskiej szkoły w Sydney (Liverpool Polish Saturday School). Celem inicjatywy jest…",
+      "date": "2026-12-03",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zbiorka-ksiazek-dla-polskiej-szkoly-w-sydney",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-03T10:21:44.193Z"
     },
     {
       "id": "andrzejki-na-wydziale-filologicznym",
@@ -143,18 +167,6 @@
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/zamkniecie-parkingu-w-dniu-5122026",
       "faculties": [
         "eksoc"
-      ],
-      "firstSeen": "2026-12-03T10:21:44.193Z"
-    },
-    {
-      "id": "zbiorka-ksiazek-dla-polskiej-szkoly-w-sydney",
-      "title": "Zbiórka książek dla polskiej szkoły w Sydney",
-      "excerpt": "W dniach od 3 do 20 grudnia na Wydziale Filologicznym Uniwersytetu Łódzkiego prowadzona będzie zbiórka książek dla polskiej szkoły w Sydney (Liverpool Polish Saturday School). Celem inicjatywy jest…",
-      "date": "2026-12-02",
-      "category": "Wydział Filologiczny",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zbiorka-ksiazek-dla-polskiej-szkoly-w-sydney",
-      "faculties": [
-        "filolog"
       ],
       "firstSeen": "2026-12-03T10:21:44.193Z"
     },
@@ -1435,18 +1447,6 @@
       "date": "2026-10-14",
       "category": "Wydział Ekonomiczno-Socjologiczny",
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/speed-firending",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "wymiana-studencka-national-dong-hwa-university",
-      "title": "Wymiana studencka – National Dong Hwa University",
-      "excerpt": "Zapraszamy do udziału w rekrutacji na wymianę studencką w National Dong Hwa University (Tajwan). To okazja, by zdobyć międzynarodowe doświadczenie akademickie, poznać nowe środowisko naukowe i…",
-      "date": "2026-10-12",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/wymiana-studencka-national-dong-hwa-university",
       "faculties": [
         "eksoc"
       ],
