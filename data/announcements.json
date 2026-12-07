@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T17:07:23.174Z",
+  "updatedAt": "2026-12-07T17:13:41.092Z",
   "items": [
     {
       "id": "milosc-w-rytmie-wloskich-piosenek-wyklad-otwarty-z-muzyka-na-zywo",
@@ -25,6 +25,30 @@
         "filolog"
       ],
       "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
+      "title": "10 lat spotkań, które zostają z nami na dłużej: ostatni moment, by dołączyć do akcji „Gość na Gwiazdkę”",
+      "excerpt": "Jesteś częścią społeczności UniLodz? Wiesz, że święta to czas radości i otwartych serc? Zgłoś się! W tym roku już po raz dziesiąty zapraszamy wszystkich członków i członkinie naszej społeczności do…",
+      "date": "2026-12-07",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-11-23T16:08:46.545Z"
+    },
+    {
+      "id": "godziny-dziekanskie-w-dniu-18122026",
+      "title": "Godziny dziekańskie w dniu 18.12.2026",
+      "excerpt": "Informujemy, że w dniu 18.12.2026 w godz. 10:00-13:00 ze względu na godziny dziekańskie ogłoszone przez Dziekana Wydziału, prof. Mariusza Sokołowicza, we wskazanych godzinach nie odbędą się zajęcia…",
+      "date": "2026-12-07",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/godziny-dziekanskie-w-dniu-18122026",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-07T17:13:40.971Z"
     },
     {
       "id": "rusza-rekrutacja-na-blended-intensive-programme-erasmus-do-rejkiawiku",
@@ -73,18 +97,6 @@
         "eksoc"
       ],
       "firstSeen": "2026-11-19T14:30:19.343Z"
-    },
-    {
-      "id": "10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
-      "title": "10 lat spotkań, które zostają z nami na dłużej: ruszyła kolejna edycja „Gościa na Gwiazdkę”",
-      "excerpt": "Jesteś częścią społeczności UniLodz? Wiesz, że święta to czas radości i otwartych serc? Zgłoś się! W tym roku już po raz dziesiąty zapraszamy wszystkich członków i członkinie naszej społeczności do…",
-      "date": "2026-12-03",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-23T16:08:46.545Z"
     },
     {
       "id": "biblioteka-wf-czynna-w-sobote-5-grudnia-br",
@@ -1437,18 +1449,6 @@
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/stypendia-daad-do-niemiec-2026-2027-studia-badania-naukowe-i-kursy-jezykowe",
       "faculties": [
         "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "szkolenie-zasoby-i-funkcjonalnosci-banku-danych-lokalnych-gus-sroda-21102026",
-      "title": "Szkolenie: Zasoby i funkcjonalności Banku Danych Lokalnych GUS - środa 21.10.2026",
-      "excerpt": "Wydziałowe Centrum Szkoleń i Praktyk Zawodowych zaprasza do udziału w szkoleniu. Tytuł szkolenia: Zasoby i funkcjonalności Banku Danych Lokalnych GUS (BDL) - Urząd Statystyczny w Łodzi Miejsce…",
-      "date": "2026-10-15",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/szkolenie-zasoby-i-funkcjonalnosci-banku-danych-lokalnych-gus-sroda-21102026",
-      "faculties": [
-        "eksoc"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
     }
