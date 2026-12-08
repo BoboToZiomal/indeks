@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T17:13:41.092Z",
+  "updatedAt": "2026-12-08T20:34:00.507Z",
   "items": [
     {
       "id": "milosc-w-rytmie-wloskich-piosenek-wyklad-otwarty-z-muzyka-na-zywo",
@@ -25,6 +25,18 @@
         "filolog"
       ],
       "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "dyplom-ukonczenia-studiow-zawsze-pod-reka-sprawdz-czym-sa-mdyplomy",
+      "title": "Dyplom ukończenia studiów zawsze pod ręką? Sprawdź, czym są mDyplomy",
+      "excerpt": "Dyplom ukończenia studiów nie musi już mieć wyłącznie papierowej formy. Dzięki usłudze mDyplomy dokumenty potwierdzające wykształcenie możesz mieć zawsze przy sobie – w aplikacji mObywatel. Sprawdź,…",
+      "date": "2026-12-08",
+      "category": "Uniwersytet",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/dyplom-ukonczenia-studiow-zawsze-pod-reka-sprawdz-czym-sa-mdyplomy",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-08T20:34:00.484Z"
     },
     {
       "id": "10-lat-spotkan-ktore-zostaja-z-nami-na-dluzej-ruszyla-kolejna-edycja-goscia-na-gwiazdke",
@@ -226,6 +238,7 @@
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/twoje-potrzeby-maja-znaczenie-ankieta-na-temat-wsparcia-osob-studiujacych-w-ul",
       "faculties": [
+        "eksoc",
         "filolog"
       ],
       "firstSeen": "2026-12-03T10:21:44.193Z"
@@ -1436,18 +1449,6 @@
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/sport-dla-osob-ze-szczegolnymi-potrzebami-razem-w-swoim-tempie",
       "faculties": [
         "eksoc",
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "stypendia-daad-do-niemiec-2026-2027-studia-badania-naukowe-i-kursy-jezykowe",
-      "title": "Stypendia DAAD do Niemiec 2026/2027 – studia, badania naukowe i kursy językowe",
-      "excerpt": "Studenci, doktoranci oraz młodzi naukowcy Uniwersytetu Łódzkiego mogą już zapoznać się z aktualną ofertą stypendialną Niemieckiej Centrali Wymiany Akademickiej (DAAD), jednej z największych na świecie…",
-      "date": "2026-10-15",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/stypendia-daad-do-niemiec-2026-2027-studia-badania-naukowe-i-kursy-jezykowe",
-      "faculties": [
         "filolog"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
