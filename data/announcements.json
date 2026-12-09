@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:34:00.507Z",
+  "updatedAt": "2026-12-09T19:05:58.326Z",
   "items": [
     {
       "id": "milosc-w-rytmie-wloskich-piosenek-wyklad-otwarty-z-muzyka-na-zywo",
@@ -25,6 +25,30 @@
         "filolog"
       ],
       "firstSeen": "2026-12-03T10:21:44.193Z"
+    },
+    {
+      "id": "swiateczna-promocja-w-wydawnictwie-ul-podaruj-wiedze-sobie-i-bliskim",
+      "title": "Świąteczna promocja w Wydawnictwie Uniwersytetu Łódzkiego – podaruj wiedzę sobie i bliskim",
+      "excerpt": "Szukasz prezentu, który naprawdę ma wartość? Podaruj wiedzę! Książki inspirują, rozwijają ciekawość świata, skłaniają do refleksji i pozwalają odkrywać nowe perspektywy. Studentom pomogą w…",
+      "date": "2026-12-09",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/swiateczna-promocja-w-wydawnictwie-ul-podaruj-wiedze-sobie-i-bliskim",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-11-30T17:05:52.005Z"
+    },
+    {
+      "id": "zrownowazony-rozwoj-w-praktyce-akademickiej-warsztaty-rady-ds-polityki-klimatyczno-srodowiskowej-ul-dla-osob-studiujacych-gospodarke-przestrzenna",
+      "title": "Zrównoważony rozwój w praktyce akademickiej: Warsztaty Rady ds. Polityki Klimatyczno-Środowiskowej UŁ dla osób studiujących Gospodarkę przestrzenną",
+      "excerpt": "2 grudnia br. odbyły się warsztaty „Zrównoważony rozwój w praktyce akademickiej: Między globalnymi trendami a lokalnym działaniem”. Warsztaty dotyczyły praktycznych aspektów realizacji celów…",
+      "date": "2026-12-09",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/zrownowazony-rozwoj-w-praktyce-akademickiej-warsztaty-rady-ds-polityki-klimatyczno-srodowiskowej-ul-dla-osob-studiujacych-gospodarke-przestrzenna",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-09T19:05:58.175Z"
     },
     {
       "id": "dyplom-ukonczenia-studiow-zawsze-pod-reka-sprawdz-czym-sa-mdyplomy",
@@ -334,18 +358,6 @@
       "date": "2026-11-27",
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/no-pain-no-gain-niekoniecznie-czyli-warsztaty-antystresowe-w-unilodz",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-30T17:05:52.005Z"
-    },
-    {
-      "id": "swiateczna-promocja-w-wydawnictwie-ul-podaruj-wiedze-sobie-i-bliskim",
-      "title": "Świąteczna promocja w Wydawnictwie UŁ – podaruj wiedzę sobie i bliskim",
-      "excerpt": "Szukasz prezentu, który naprawdę ma wartość? Podaruj wiedzę! Książki inspirują, rozwijają ciekawość świata, skłaniają do refleksji i pozwalają odkrywać nowe perspektywy. Studentom pomogą w…",
-      "date": "2026-11-27",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/swiateczna-promocja-w-wydawnictwie-ul-podaruj-wiedze-sobie-i-bliskim",
       "faculties": [
         "filolog"
       ],
@@ -1436,19 +1448,6 @@
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/kultura-zaczyna-sie-od-was-wypelnij-ankiete-i-wspoltworz-kulture-w-unilodz",
       "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "sport-dla-osob-ze-szczegolnymi-potrzebami-razem-w-swoim-tempie",
-      "title": "Sport dla osób ze szczególnymi potrzebami – razem, w swoim tempie",
-      "excerpt": "Ruch to zdrowie, ale też świetna zabawa i okazja do spotkań. Właśnie o tym są zajęcia Sport dla osób ze szczególnymi potrzebami, organizowane przez Centrum Wsparcia i Dostępności oraz Centrum Sportu…",
-      "date": "2026-10-15",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/sport-dla-osob-ze-szczegolnymi-potrzebami-razem-w-swoim-tempie",
-      "faculties": [
-        "eksoc",
         "filolog"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
