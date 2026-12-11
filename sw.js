@@ -1,6 +1,6 @@
 // Wygenerowane przy budowaniu (vite.config.ts) – nie edytuj ręcznie.
-const CACHE = "indeks-0.9.0-56d2e4b8";
-const ASSETS = ["./index.html","./assets/index-BiTr9O1e.js","./assets/ai-B27rPZuV.js","./assets/error-BTdmRKoB.js","./assets/firebase-DtbfGOf4.js","./assets/node.browser-HQ5SKBOf.js","./assets/node.browser-RZa925O0.js","./assets/index-D9epbIdn.css","./assets/public-sans-latin-ext-wght-normal-MQgHevqp.woff2","./assets/public-sans-latin-wght-normal-DdeTHZLK.woff2","./assets/public-sans-vietnamese-wght-normal-CtlIRbEm.woff2","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./manifest.webmanifest"];
+const CACHE = "indeks-0.9.1-c045c5b7";
+const ASSETS = ["./index.html","./assets/index-BFYaP34m.js","./assets/ai-CHl9E-OL.js","./assets/error-BTdmRKoB.js","./assets/firebase-Dw4bIkbw.js","./assets/node.browser-BkpcsGVM.js","./assets/node.browser-HQ5SKBOf.js","./assets/index-D9epbIdn.css","./assets/public-sans-latin-ext-wght-normal-MQgHevqp.woff2","./assets/public-sans-latin-wght-normal-DdeTHZLK.woff2","./assets/public-sans-vietnamese-wght-normal-CtlIRbEm.woff2","./apple-touch-icon.png","./favicon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./manifest.webmanifest"];
 const INDEX = new URL("./index.html", self.registration.scope).href;
 // Strona główna Indeksu (strona/, scripts/deploy-site.mjs) leży w zasięgu workera, ale nie jest aplikacją: jej adresy
 // idą zawsze prosto do sieci. Starsze workery podawały w jej miejscu aplikację, która pod strona/ wczytuje się pusta.
