@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T19:05:58.326Z",
+  "updatedAt": "2026-12-11T04:29:53.111Z",
   "items": [
     {
       "id": "milosc-w-rytmie-wloskich-piosenek-wyklad-otwarty-z-muzyka-na-zywo",
@@ -13,6 +13,18 @@
         "filolog"
       ],
       "firstSeen": "2026-12-04T17:07:22.791Z"
+    },
+    {
+      "id": "akceleratorem-dostepnosci-od-nas-dla-nas-masz-pomysl-wypelnij-ankiete",
+      "title": "Akceleratorem Dostępności „Od nas dla nas”. Masz pomysł? Wypełnij ankietę.",
+      "excerpt": "Masz pomysł na technologię, która może zmienić codzienność osób z niepełnosprawnościami? A może już rozwijasz takie rozwiązanie? Chcemy o nim usłyszeć! Uruchamiamy prace nad Akceleratorem Dostępności…",
+      "date": "2026-12-10",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/akceleratorem-dostepnosci-od-nas-dla-nas-masz-pomysl-wypelnij-ankiete",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-11T04:29:52.977Z"
     },
     {
       "id": "zmalujmy-cos-na-swieta-spotkanie-integracyjne-dla-studentow-wydzialu-filologicznego",
@@ -1435,18 +1447,6 @@
       "date": "2026-10-15",
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/dzien-edukacji-narodowej-na-uniwersytecie-lodzkim-podziekowania-od-rektora-za-trud-dydaktyki-medale-odznaczenia-i-wyroznienia",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "kultura-zaczyna-sie-od-was-wypelnij-ankiete-i-wspoltworz-kulture-w-unilodz",
-      "title": "Kultura zaczyna się od Was! Wypełnij ankietę i współtwórz kulturę w UniLodz",
-      "excerpt": "Jakiej kultury potrzebujecie na Uniwersytecie Łódzkim? Co Was interesuje, jakie inicjatywy chcecie rozwijać i co ułatwiłoby Wam udział w życiu kulturalnym na uczelni? Chcemy poznać Wasze potrzeby i…",
-      "date": "2026-10-15",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/kultura-zaczyna-sie-od-was-wypelnij-ankiete-i-wspoltworz-kulture-w-unilodz",
       "faculties": [
         "filolog"
       ],
