@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T04:29:53.111Z",
+  "updatedAt": "2026-12-11T22:06:31.988Z",
   "items": [
     {
       "id": "milosc-w-rytmie-wloskich-piosenek-wyklad-otwarty-z-muzyka-na-zywo",
@@ -15,6 +15,18 @@
       "firstSeen": "2026-12-04T17:07:22.791Z"
     },
     {
+      "id": "ortograficzna-podroz-po-filmowej-lodzi-podsumowanie-xi-edycji-dyktanda-mikolajkowego-na-ul",
+      "title": "Ortograficzna podróż po filmowej Łodzi – podsumowanie XI edycji Dyktanda Mikołajkowego na UŁ",
+      "excerpt": "10 grudnia w auli A4 Wydziału Filologicznego Uniwersytetu Łódzkiego odbyła się jedenasta edycja Dyktanda Mikołajkowego, zorganizowana przez członków Koła Naukowego Językoznawców oraz Koła Naukowego…",
+      "date": "2026-12-11",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/ortograficzna-podroz-po-filmowej-lodzi-podsumowanie-xi-edycji-dyktanda-mikolajkowego-na-ul",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-11T22:06:31.780Z"
+    },
+    {
       "id": "akceleratorem-dostepnosci-od-nas-dla-nas-masz-pomysl-wypelnij-ankiete",
       "title": "Akceleratorem Dostępności „Od nas dla nas”. Masz pomysł? Wypełnij ankietę.",
       "excerpt": "Masz pomysł na technologię, która może zmienić codzienność osób z niepełnosprawnościami? A może już rozwijasz takie rozwiązanie? Chcemy o nim usłyszeć! Uruchamiamy prace nad Akceleratorem Dostępności…",
@@ -25,6 +37,30 @@
         "eksoc"
       ],
       "firstSeen": "2026-12-11T04:29:52.977Z"
+    },
+    {
+      "id": "psia-kosc-po-raz-15-wsparlismy-potrzebujace-zwierzeta-prawie-tona-dobra-od-spolecznosci-ul",
+      "title": "Psia Kość! Po raz 15. wsparliśmy potrzebujące zwierzęta. Prawie tona dobra od społeczności UŁ!",
+      "excerpt": "Tradycyjnie już w listopadzie na całym naszym uczelnianym kampusie znaleźć można było punkty, do których wrzucaliśmy dary - karmę, koce i podkłady. A to wszystko po to, by pomóc psom i kotom ze…",
+      "date": "2026-12-10",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/psia-kosc-po-raz-15-wsparlismy-potrzebujace-zwierzeta-prawie-tona-dobra-od-spolecznosci-ul",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-11T22:06:31.780Z"
+    },
+    {
+      "id": "sztuka-ktora-pyta-o-to-ile-naprawde-potrzebujemy-open-call-do-ii-edycji-projektu-na-styku-swiatow",
+      "title": "Sztuka, która pyta o to, ile naprawdę potrzebujemy. Open call do II edycji projektu „Na styku światów”",
+      "excerpt": "Wracamy. I po raz kolejny zapraszamy Was do udziału w projekcie ,, Na styku światów”, w którym nie trzeba znać się na wykresach, żeby zrozumieć ekonomię. Wystarczy się zatrzymać się i popatrzeć.…",
+      "date": "2026-12-10",
+      "category": "Uniwersytet",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/sztuka-ktora-pyta-o-to-ile-naprawde-potrzebujemy-open-call-do-ii-edycji-projektu-na-styku-swiatow",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-11T22:06:31.780Z"
     },
     {
       "id": "zmalujmy-cos-na-swieta-spotkanie-integracyjne-dla-studentow-wydzialu-filologicznego",
@@ -39,6 +75,30 @@
       "firstSeen": "2026-12-03T10:21:44.193Z"
     },
     {
+      "id": "lowimy-najlepsze-teksty-konkurs-im-prof-miroslawa-przybylskiego",
+      "title": "Łowimy najlepsze teksty! Konkurs im. Prof. Mirosława Przybylskiego",
+      "excerpt": "Wystartowała trzecia edycja Konkursu Uniwersytetu Łódzkiego dla osób studiujących i doktoryzujących się na najlepszy artykuł popularnonaukowy. Tegoroczna odsłona to jeszcze większa pula nagród i nowe…",
+      "date": "2026-12-09",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/lowimy-najlepsze-teksty-konkurs-im-prof-miroslawa-przybylskiego",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-11T22:06:31.780Z"
+    },
+    {
+      "id": "praktyki-erasmus-w-niemczech-miedzynarodowa-akademia-talentow-7-13-lutego-2027-r",
+      "title": "Praktyki Erasmus+ w Niemczech – Międzynarodowa Akademia Talentów (7–13 lutego 2027 r.)",
+      "excerpt": "Niemieckie stowarzyszenie InKontakt e.V. zaprasza studentów Uniwersytetu Łódzkiego do udziału w krótkoterminowych praktykach zagranicznych w ramach programu Erasmus+.",
+      "date": "2026-12-09",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/praktyki-erasmus-w-niemczech-miedzynarodowa-akademia-talentow-7-13-lutego-2027-r",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-11T22:06:31.780Z"
+    },
+    {
       "id": "swiateczna-promocja-w-wydawnictwie-ul-podaruj-wiedze-sobie-i-bliskim",
       "title": "Świąteczna promocja w Wydawnictwie Uniwersytetu Łódzkiego – podaruj wiedzę sobie i bliskim",
       "excerpt": "Szukasz prezentu, który naprawdę ma wartość? Podaruj wiedzę! Książki inspirują, rozwijają ciekawość świata, skłaniają do refleksji i pozwalają odkrywać nowe perspektywy. Studentom pomogą w…",
@@ -49,6 +109,18 @@
         "filolog"
       ],
       "firstSeen": "2026-11-30T17:05:52.005Z"
+    },
+    {
+      "id": "twoja-praca-dyplomowa-dotyczy-bezpieczenstwa-polski-zglos-ja-do-konkursu-alioth",
+      "title": "Twoja praca dyplomowa dotyczy bezpieczeństwa Polski? Zgłoś ją do Konkursu Alioth!",
+      "excerpt": "Masz za sobą obronę pracy dyplomowej poświęconej bezpieczeństwu narodowemu, obronności lub przemysłowi obronnemu? Wykorzystaj szansę na zaprezentowanie wyników swoich badań i zdobycie nagrody! Trwa…",
+      "date": "2026-12-09",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/twoja-praca-dyplomowa-dotyczy-bezpieczenstwa-polski-zglos-ja-do-konkursu-alioth",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-11T22:06:31.780Z"
     },
     {
       "id": "zrownowazony-rozwoj-w-praktyce-akademickiej-warsztaty-rady-ds-polityki-klimatyczno-srodowiskowej-ul-dla-osob-studiujacych-gospodarke-przestrzenna",
@@ -70,7 +142,8 @@
       "category": "Uniwersytet",
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/dyplom-ukonczenia-studiow-zawsze-pod-reka-sprawdz-czym-sa-mdyplomy",
       "faculties": [
-        "eksoc"
+        "eksoc",
+        "filolog"
       ],
       "firstSeen": "2026-12-08T20:34:00.484Z"
     },
@@ -1375,78 +1448,6 @@
       "date": "2026-10-19",
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/xx-edycja-targow-pracy-uniwersytetu-lodzkiego-22-pazdziernika",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "przedstawiciele-spolecznosci-wydzialu-filologicznego-wyroznieni-na-uroczystym-posiedzeniu-senatu-ul-z-okazji-dnia-edukacji-narodowej",
-      "title": "Przedstawiciele społeczności Wydziału Filologicznego wyróżnieni na uroczystym posiedzeniu Senatu UŁ z okazji Dnia Edukacji Narodowej",
-      "excerpt": "14 października z okazji święta edukacji pracownicy i studenci Uniwersytetu Łódzkiego odebrali odznaczenia państwowe i uczelniane. W gronie wyróżnionych znalazły się osoby zatrudnione oraz studiujące…",
-      "date": "2026-10-16",
-      "category": "Wydział Filologiczny",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/przedstawiciele-spolecznosci-wydzialu-filologicznego-wyroznieni-na-uroczystym-posiedzeniu-senatu-ul-z-okazji-dnia-edukacji-narodowej",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "z-landi-jest-nam-po-drodze-nowa-strefa-studenta-juz-otwarta",
-      "title": "Z Landi jest nam po drodze. Nowa Strefa Studenta już otwarta!",
-      "excerpt": "Na Wydziale Filologicznym UŁ powstała nowa Strefa Studenta, ufundowana przez firmę transportowo-spedycyjną Landi. To kolejny efekt partnerstwa uczelni z biznesem, dzięki któremu społeczność akademicka…",
-      "date": "2026-10-16",
-      "category": "Wydział Filologiczny",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/z-landi-jest-nam-po-drodze-nowa-strefa-studenta-juz-otwarta",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "zglos-swoje-kolo-naukowe-ogolnopolski-konkurs-dla-kol-naukowych-struna-2026",
-      "title": "Zgłoś swoje koło naukowe! Ogólnopolski konkurs dla kół naukowych StRuNa 2026",
-      "excerpt": "W Ogólnopolskim konkursie dla kół naukowych StRuNa 2026 nagrodzone zostały koła naukowe i osoby studiujące, które zrealizowały najciekawsze przedsięwzięcia między 1 października 2025 roku a 30…",
-      "date": "2026-10-16",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zglos-swoje-kolo-naukowe-ogolnopolski-konkurs-dla-kol-naukowych-struna-2026",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "default-8431583b36eb22fa0c4dd58f365e645e",
-      "title": "Szkolenie: Wstęp do Portalu Geostatystycznego Urząd Statystyczny w Łodzi - piątek 23.10.2026",
-      "excerpt": "Wydziałowe Centrum Szkoleń i Praktyk Zawodowych zaprasza do udziału w szkoleniu. Tytuł szkolenia: Wstęp do Portalu Geostatystycznego – narzędzia do przestrzennej wizualizacji danych…",
-      "date": "2026-10-15",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/default-8431583b36eb22fa0c4dd58f365e645e",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "default-cf8834adaa5aeaa0d081c29ffbb00139",
-      "title": "Szkolenie: SMUP – System Monitorowania Usług Publicznych - czwartek 22.10.2026",
-      "excerpt": "Wydziałowe Centrum Szkoleń i Praktyk Zawodowych zaprasza do udziału w szkoleniu. Tytuł szkolenia: SMUP – System Monitorowania Usług Publicznych Miejsce realizacji szkolenia: Wydział…",
-      "date": "2026-10-15",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/default-cf8834adaa5aeaa0d081c29ffbb00139",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "dzien-edukacji-narodowej-na-uniwersytecie-lodzkim-podziekowania-od-rektora-za-trud-dydaktyki-medale-odznaczenia-i-wyroznienia",
-      "title": "Dzień Edukacji Narodowej na Uniwersytecie Łódzkim – podziękowania od rektora za trud dydaktyki, medale, odznaczenia i wyróżnienia",
-      "excerpt": "Społeczność akademicka Uniwersytetu Łódzkiego uroczyście obchodziła święto dydaktyków i nauczycieli. Z okazji Dnia Edukacji Narodowej 14 października w Auli im. prof. Wacława Szuberta odbyło się…",
-      "date": "2026-10-15",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/dzien-edukacji-narodowej-na-uniwersytecie-lodzkim-podziekowania-od-rektora-za-trud-dydaktyki-medale-odznaczenia-i-wyroznienia",
       "faculties": [
         "filolog"
       ],
