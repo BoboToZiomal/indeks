@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T22:06:31.988Z",
+  "updatedAt": "2026-12-14T09:00:01.848Z",
   "items": [
+    {
+      "id": "anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
+      "title": "Anatomia walki. Projekcja filmu „Dom Studenta” oraz dyskusja z reżyserem.",
+      "excerpt": "Zapraszamy na projekcję filmu „Dom Studenta” wyróżnionego podczas tegorocznego festiwalu filmów dokumentalnych Człowiek w Zagrożeniu nagrodą dla najlepszego reportażu video, która odbędzie się 14…",
+      "date": "2026-12-14",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-14T09:00:01.835Z"
+    },
     {
       "id": "milosc-w-rytmie-wloskich-piosenek-wyklad-otwarty-z-muzyka-na-zywo",
       "title": "Miłość w rytmie włoskich piosenek. Wykład otwarty z muzyką na żywo",
@@ -1438,18 +1450,6 @@
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/sukces-naszej-absolwentki-w-konkursie-dimaq-uni-2026",
       "faculties": [
         "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "xx-edycja-targow-pracy-uniwersytetu-lodzkiego-22-pazdziernika",
-      "title": "XX edycja Targów Pracy Uniwersytetu Łódzkiego. Zapraszamy 22 października!",
-      "excerpt": "To wydarzenie, które od lat łączy studentów, absolwentów i pracodawców, pomagając młodym ludziom odnaleźć się na rynku pracy i świadomie planować swoją przyszłość zawodową. 22 października Uniwersytet…",
-      "date": "2026-10-19",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/xx-edycja-targow-pracy-uniwersytetu-lodzkiego-22-pazdziernika",
-      "faculties": [
-        "filolog"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
     }
