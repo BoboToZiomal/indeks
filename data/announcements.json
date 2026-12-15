@@ -1,11 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:00:01.848Z",
+  "updatedAt": "2026-12-15T08:45:35.768Z",
   "items": [
     {
+      "id": "nowy-numer-czasopisma-studenckiego-italiamo",
+      "title": "Nowy numer czasopisma studenckiego „ItaliAMO”",
+      "excerpt": "Ukazał się XXI numer „ItaliAMO” – dwujęzycznego periodyku popularnonaukowego przygotowanego przez Studenckie Koło Naukowe Italianistów UŁ. W nowym wydaniu zebrano kilkanaście tekstów i wywiadów w…",
+      "date": "2026-12-15",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/nowy-numer-czasopisma-studenckiego-italiamo",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-15T08:45:35.754Z"
+    },
+    {
       "id": "anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
-      "title": "Anatomia walki. Projekcja filmu „Dom Studenta” oraz dyskusja z reżyserem.",
-      "excerpt": "Zapraszamy na projekcję filmu „Dom Studenta” wyróżnionego podczas tegorocznego festiwalu filmów dokumentalnych Człowiek w Zagrożeniu nagrodą dla najlepszego reportażu video, która odbędzie się 14…",
+      "title": "Anatomia walki. Projekcja filmu „Dom studenta” oraz dyskusja z reżyserem",
+      "excerpt": "Zapraszamy na projekcję filmu „Dom studenta” wyróżnionego podczas tegorocznego festiwalu filmów dokumentalnych Człowiek w Zagrożeniu nagrodą dla najlepszego reportażu video, która odbędzie się 14…",
       "date": "2026-12-14",
       "category": "Wydział Ekonomiczno-Socjologiczny",
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
@@ -13,6 +25,30 @@
         "eksoc"
       ],
       "firstSeen": "2026-12-14T09:00:01.835Z"
+    },
+    {
+      "id": "tref-z-hanysym-czyli-gra-o-jezyku-slaskim",
+      "title": "Tref z Hanysym, czyli gra o języku śląskim!",
+      "excerpt": "Proponujemy Wam, żebyście oderwali się na chwilę od świątecznych przygotowań i przyszli do BUŁy na warsztaty o języku śląskim! Czekōmy na Wŏs z grōm, we kieryj bydziecie musieli zinterpretować krōtkõ…",
+      "date": "2026-12-14",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/tref-z-hanysym-czyli-gra-o-jezyku-slaskim",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-15T08:45:35.754Z"
+    },
+    {
+      "id": "unilodz-dla-wosp-nasze-2-studencie-sztaby-znow-zagraja-dolacz-do-nich",
+      "title": "UniLodz dla WOŚP! Nasze 2 studenckie sztaby znów zagrają. Dołącz do nich!",
+      "excerpt": "Już 31 stycznia odbędzie się 35. Finał Wielkiej Orkiestry Świątecznej Pomocy. Tym razem zagramy na neonatologię pod hasłem „Dzisiaj?! Zdrowie noworodka najważniejsze!”. Ponownie na Uniwersytecie…",
+      "date": "2026-12-14",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/unilodz-dla-wosp-nasze-2-studencie-sztaby-znow-zagraja-dolacz-do-nich",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-11-12T13:52:02.437Z"
     },
     {
       "id": "milosc-w-rytmie-wloskich-piosenek-wyklad-otwarty-z-muzyka-na-zywo",
@@ -872,18 +908,6 @@
       "firstSeen": "2026-11-10T13:35:25.306Z"
     },
     {
-      "id": "unilodz-dla-wosp-nasze-2-studencie-sztaby-znow-zagraja-dolacz-do-nich",
-      "title": "UniLodz dla WOŚP! Nasze 2 studenckie sztaby znów zagrają. Dołącz do nich!",
-      "excerpt": "Już 31 stycznia odbędzie się 35. Finał Wielkiej Orkiestry Świątecznej Pomocy. Tym razem zagramy na neonatologię pod hasłem „Dzisiaj?! Zdrowie noworodka najważniejsze!”. Ponownie na Uniwersytecie…",
-      "date": "2026-11-10",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/unilodz-dla-wosp-nasze-2-studencie-sztaby-znow-zagraja-dolacz-do-nich",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-12T13:52:02.437Z"
-    },
-    {
       "id": "default-3bf945bde0e4667d52b75153b95e066b",
       "title": "Szkolenie: Zasoby i funkcjonalności Banku Danych Lokalnych GUS - środa 18.11.2026",
       "excerpt": "Wydziałowe Centrum Szkoleń i Praktyk Zawodowych zaprasza do udziału w szkoleniu. Tytuł szkolenia: Zasoby i funkcjonalności Banku Danych Lokalnych GUS (BDL) - Urząd Statystyczny w Łodzi Miejsce…",
@@ -1426,30 +1450,6 @@
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/studentka-filologii-angielskiej-z-podwojnym-dyplomem-magisterskim-unic",
       "faculties": [
         "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "wolnosc-wypowiedzi-na-uczelni-podziel-sie-swoja-opinia-w-ankiecie",
-      "title": "Wolność wypowiedzi na uczelni – podziel się swoją opinią w ankiecie",
-      "excerpt": "Czy na uczelni można swobodnie wyrażać swoje poglądy? Gdzie przebiegają granice akademickiej debaty? Jak kontrowersje światopoglądowe wpływają na życie akademickie? Podziel się swoimi doświadczeniami…",
-      "date": "2026-10-21",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/wolnosc-wypowiedzi-na-uczelni-podziel-sie-swoja-opinia-w-ankiecie",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "sukces-naszej-absolwentki-w-konkursie-dimaq-uni-2026",
-      "title": "Sukces absolwentki EkSoc w konkursie DIMAQ UNI 2026",
-      "excerpt": "Z dumą informujemy, że praca dyplomowa mgr Katarzyny Błoch pt. „Charakterystyka strategii marketingowych przedsiębiorstw branży kosmetycznej na przykładzie kultury krajów arabskich”, napisana pod…",
-      "date": "2026-10-20",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/sukces-naszej-absolwentki-w-konkursie-dimaq-uni-2026",
-      "faculties": [
-        "eksoc"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
     }
