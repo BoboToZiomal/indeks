@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:45:35.768Z",
+  "updatedAt": "2026-12-16T05:05:02.695Z",
   "items": [
+    {
+      "id": "kulisy-studenckiego-zycia-na-filologu-poznajcie-ambasadorki-wydzialu-filologicznego",
+      "title": "Kulisy studenckiego życia na Filologu. Poznajcie ambasadorki Wydziału Filologicznego",
+      "excerpt": "Wydział Filologiczny ma dwie nowe twarze. Patrycja Florczak oraz Aleksandra Jaśkiewicz zostały wybrane na ambasadorki naszego wydziału. Będą reprezentować naszą społeczność podczas wydarzeń…",
+      "date": "2026-12-15",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/kulisy-studenckiego-zycia-na-filologu-poznajcie-ambasadorki-wydzialu-filologicznego",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-16T05:05:02.514Z"
+    },
     {
       "id": "nowy-numer-czasopisma-studenckiego-italiamo",
       "title": "Nowy numer czasopisma studenckiego „ItaliAMO”",
@@ -1436,18 +1448,6 @@
       "date": "2026-10-21",
       "category": "Wydział Filologiczny",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/social-media-pod-lupa-najnowszy-numer-studenckiego-pisma-transcendentalne",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "studentka-filologii-angielskiej-z-podwojnym-dyplomem-magisterskim-unic",
-      "title": "Studentka filologii angielskiej z podwójnym dyplomem magisterskim (UNIC)",
-      "excerpt": "Sojusz UNIC oferuje osobom studiującym wiele możliwości mobilności – jedną z nich jest sposobność pracy nad podwójnym dyplomem we współpracy z uczelniami partnerskimi. Izabela, która studiowała…",
-      "date": "2026-10-21",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/studentka-filologii-angielskiej-z-podwojnym-dyplomem-magisterskim-unic",
       "faculties": [
         "filolog"
       ],
