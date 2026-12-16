@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:05:02.695Z",
+  "updatedAt": "2026-12-16T16:06:00.892Z",
   "items": [
     {
       "id": "kulisy-studenckiego-zycia-na-filologu-poznajcie-ambasadorki-wydzialu-filologicznego",
@@ -25,6 +25,18 @@
         "filolog"
       ],
       "firstSeen": "2026-12-15T08:45:35.754Z"
+    },
+    {
+      "id": "otworz-sie-na-nowe-doswiadczenia-trzy-staze-unic-na-uniwersytecie-w-bochum",
+      "title": "Otwórz się na nowe doświadczenia! Trzy staże UNIC na Uniwersytecie w Bochum",
+      "excerpt": "A gdyby tak tworzyć swoją codzienność akademicką również w Niemczech? Poznać od środka pracę zagranicznej uczelni, dołączyć do międzynarodowego zespołu i zdobyć doświadczenie, którego nie da się…",
+      "date": "2026-12-15",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/otworz-sie-na-nowe-doswiadczenia-trzy-staze-unic-na-uniwersytecie-w-bochum",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-16T16:06:00.615Z"
     },
     {
       "id": "anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
@@ -1438,18 +1450,6 @@
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/rekrutacja-na-kursy-cerge-ei-zdobadz-certyfikat-i-punkty-ects",
       "faculties": [
         "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "social-media-pod-lupa-najnowszy-numer-studenckiego-pisma-transcendentalne",
-      "title": "Social media pod lupą. Najnowszy numer studenckiego pisma „Transcendentalne”",
-      "excerpt": "Trzeci numer czasopisma „Transcendentalne” jest już dostępny! Tym razem studenci przyglądają się rosnącej roli mediów społecznościowych jako źródła informacji oraz konsekwencjom tego zjawiska dla…",
-      "date": "2026-10-21",
-      "category": "Wydział Filologiczny",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/social-media-pod-lupa-najnowszy-numer-studenckiego-pisma-transcendentalne",
-      "faculties": [
-        "filolog"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
     }
