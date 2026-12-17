@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T16:06:00.892Z",
+  "updatedAt": "2026-12-17T11:46:16.555Z",
   "items": [
+    {
+      "id": "zarzadzanie-logistyczne-w-praktyce-studencka-wizyta-studyjna-w-przedsiebiorstwie-logistycznym",
+      "title": "Zarządzanie logistyczne w praktyce – studencka wizyta studyjna w przedsiębiorstwie logistycznym",
+      "excerpt": "Istotnym komponentem procesu kształcenia akademickiego jest konfrontowanie wiedzy teoretycznej z praktycznym wymiarem funkcjonowania przedsiębiorstw, stanowiących „żywe organizmy” otoczenia…",
+      "date": "2026-12-17",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/zarzadzanie-logistyczne-w-praktyce-studencka-wizyta-studyjna-w-przedsiebiorstwie-logistycznym",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-17T11:46:16.473Z"
+    },
+    {
+      "id": "co-laczy-nauke-i-swieta-grudniowe-sniadanie-prasowe-unilodz",
+      "title": "Co łączy naukę i święta? Grudniowe śniadanie prasowe UniLodz!",
+      "excerpt": "Na Uniwersytecie Łódzkim wiemy, że wiedza nabiera pełnego znaczenia dopiero wtedy, kiedy się nią dzielimy. Właśnie dlatego tak chętnie organizujemy śniadania prasowe UŁ – spotkania, podczas których…",
+      "date": "2026-12-16",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/co-laczy-nauke-i-swieta-grudniowe-sniadanie-prasowe-unilodz",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-17T11:46:16.473Z"
+    },
+    {
+      "id": "your-voice-matters-jak-ci-sie-studiuje-na-ul-badanie-satysfakcji-i-doswiadczen-studentow-zagranicznych-ul-wypelnij-ankiete",
+      "title": "Your Voice Matters! Jak Ci się studiuje na UŁ? Badanie satysfakcji i doświadczeń studentów zagranicznych UŁ, wypełnij ankietę!",
+      "excerpt": "Każdy ma swoją historię studiowania. Jedni dopiero poznają Uniwersytet Łódzki, inni zdążyli już znaleźć tu swoje miejsce. A jak wygląda Twoja?",
+      "date": "2026-12-16",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/your-voice-matters-jak-ci-sie-studiuje-na-ul-badanie-satysfakcji-i-doswiadczen-studentow-zagranicznych-ul-wypelnij-ankiete",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-17T11:46:16.473Z"
+    },
     {
       "id": "kulisy-studenckiego-zycia-na-filologu-poznajcie-ambasadorki-wydzialu-filologicznego",
       "title": "Kulisy studenckiego życia na Filologu. Poznajcie ambasadorki Wydziału Filologicznego",
@@ -1414,42 +1450,6 @@
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/najlepsi-z-najlepszych-nagrody-rektora-dla-osob-studiujacych-na-ul-juz-przyznane",
       "faculties": [
         "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "nie-wszystko-da-sie-przewidziec-nnw-i-oc-dla-osob-studiujacych-oferta-na-rok-2026-2027",
-      "title": "Nie wszystko da się przewidzieć. NNW i OC dla osób studiujących – oferta na rok 2026/2027",
-      "excerpt": "Wypadek, uraz czy nieumyślnie wyrządzona szkoda mogą zdarzyć się każdemu. Jeśli chcesz mieć dodatkowe zabezpieczenie na takie sytuacje, możesz skorzystać z przygotowanej dla osób studiujących w…",
-      "date": "2026-10-21",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/nie-wszystko-da-sie-przewidziec-nnw-i-oc-dla-osob-studiujacych-oferta-na-rok-2026-2027",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "pochwal-sie-nam-swoimi-osiagnieciami-rusza-nabor-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego",
-      "title": "Pochwal się nam swoimi osiągnięciami! Zbliża się koniec naboru wniosków o stypendium Ministra Nauki i Szkolnictwa Wyższego!",
-      "excerpt": "Studiujesz na UniLodz i masz na swoim koncie znaczące osiągnięcia naukowe lub artystyczne? A może sportowe? Pochwal się nimi i złóż wniosek o stypendium Ministra Nauki i Szkolnictwa Wyższego!",
-      "date": "2026-10-21",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/pochwal-sie-nam-swoimi-osiagnieciami-rusza-nabor-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "rekrutacja-na-kursy-cerge-ei-zdobadz-certyfikat-i-punkty-ects",
-      "title": "Last call! Rekrutacja na kursy CERGE-EI – zdobądź certyfikat i punkty ECTS",
-      "excerpt": "Interesujesz się ekonomią i chcesz zdobyć praktyczne umiejętności cenione na rynku pracy? Zapraszamy osoby studiujące na EkSoc UŁ do udziału w intensywnych kursach organizowanych we współpracy z…",
-      "date": "2026-10-21",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/rekrutacja-na-kursy-cerge-ei-zdobadz-certyfikat-i-punkty-ects",
-      "faculties": [
-        "eksoc"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
     }
