@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T11:46:16.555Z",
+  "updatedAt": "2026-12-18T11:27:09.552Z",
   "items": [
+    {
+      "id": "anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
+      "title": "Anatomia walki. Projekcja filmu „Dom studenta” oraz dyskusja z reżyserem",
+      "excerpt": "Zapraszamy na projekcję filmu „Dom studenta” wyróżnionego podczas tegorocznego festiwalu filmów dokumentalnych Człowiek w Zagrożeniu nagrodą dla najlepszego reportażu video, która odbędzie się 14…",
+      "date": "2026-12-18",
+      "category": "Wydział Ekonomiczno-Socjologiczny",
+      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
+      "faculties": [
+        "eksoc"
+      ],
+      "firstSeen": "2026-12-14T09:00:01.835Z"
+    },
+    {
+      "id": "tref-z-hanysym-czyli-gra-o-jezyku-slaskim",
+      "title": "Dziś w Bibliotece UŁ Tref z Hanysym, czyli gra o języku śląskim. Zapraszamy!",
+      "excerpt": "Proponujemy Wam, żebyście oderwali się na chwilę od świątecznych przygotowań i przyszli do BUŁy na warsztaty o języku śląskim! Czekōmy na Wŏs z grōm, we kieryj bydziecie musieli zinterpretować krōtkõ…",
+      "date": "2026-12-18",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/tref-z-hanysym-czyli-gra-o-jezyku-slaskim",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-15T08:45:35.754Z"
+    },
     {
       "id": "zarzadzanie-logistyczne-w-praktyce-studencka-wizyta-studyjna-w-przedsiebiorstwie-logistycznym",
       "title": "Zarządzanie logistyczne w praktyce – studencka wizyta studyjna w przedsiębiorstwie logistycznym",
@@ -73,30 +97,6 @@
         "filolog"
       ],
       "firstSeen": "2026-12-16T16:06:00.615Z"
-    },
-    {
-      "id": "anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
-      "title": "Anatomia walki. Projekcja filmu „Dom studenta” oraz dyskusja z reżyserem",
-      "excerpt": "Zapraszamy na projekcję filmu „Dom studenta” wyróżnionego podczas tegorocznego festiwalu filmów dokumentalnych Człowiek w Zagrożeniu nagrodą dla najlepszego reportażu video, która odbędzie się 14…",
-      "date": "2026-12-14",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-12-14T09:00:01.835Z"
-    },
-    {
-      "id": "tref-z-hanysym-czyli-gra-o-jezyku-slaskim",
-      "title": "Tref z Hanysym, czyli gra o języku śląskim!",
-      "excerpt": "Proponujemy Wam, żebyście oderwali się na chwilę od świątecznych przygotowań i przyszli do BUŁy na warsztaty o języku śląskim! Czekōmy na Wŏs z grōm, we kieryj bydziecie musieli zinterpretować krōtkõ…",
-      "date": "2026-12-14",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/tref-z-hanysym-czyli-gra-o-jezyku-slaskim",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-12-15T08:45:35.754Z"
     },
     {
       "id": "unilodz-dla-wosp-nasze-2-studencie-sztaby-znow-zagraja-dolacz-do-nich",
