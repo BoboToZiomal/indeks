@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T11:27:09.552Z",
+  "updatedAt": "2026-12-21T13:12:18.396Z",
   "items": [
+    {
+      "id": "film-laczy-pokolenia-druga-edycja-warsztatow-miedzypokoleniowych-na-ul",
+      "title": "Film łączy pokolenia. Druga edycja warsztatów międzypokoleniowych na UŁ",
+      "excerpt": "Społeczna odpowiedzialność uczelni to także tworzenie przestrzeni do spotkań, dialogu i współpracy osób w różnym wieku. Przykładem takich inicjatyw jest cykl warsztatów filmowych „Studenci i Seniorzy…",
+      "date": "2026-12-21",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/film-laczy-pokolenia-druga-edycja-warsztatow-miedzypokoleniowych-na-ul",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-21T13:12:18.384Z"
+    },
+    {
+      "id": "filolog-na-swieta-boze-narodzenie-po-serbsku-debowe-galezie-iskry-i-szczesliwa-moneta",
+      "title": "Filolog na Święta: Boże Narodzenie po serbsku. Dębowe gałęzie, iskry i szczęśliwa moneta",
+      "excerpt": "Dębowe drewno przynoszone z lasu, świąteczny chleb z ukrytą monetą i pierwszy gość, który ma zapewnić rodzinie szczęście na cały rok. O serbskich zwyczajach bożonarodzeniowych opowiada prof. Dalibor…",
+      "date": "2026-12-21",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/filolog-na-swieta-boze-narodzenie-po-serbsku-debowe-galezie-iskry-i-szczesliwa-moneta",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-21T13:12:18.384Z"
+    },
+    {
+      "id": "zmiana-w-dyzuze-biura-obslugi-studenta",
+      "title": "Zmiana dyżuru Biura Obsługi Studenta",
+      "excerpt": "W dniu 22.12.2026 r. (wtorek) Biuro ds. Obsługi Studenta będzie czynne w godz. 10.00-14.00",
+      "date": "2026-12-21",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zmiana-w-dyzuze-biura-obslugi-studenta",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-21T13:12:18.384Z"
+    },
+    {
+      "id": "zmiania-dyzuru-dziekanatu-studentow-zagranicznych",
+      "title": "Zmiania dyżuru Dziekanatu Studentów Zagranicznych",
+      "excerpt": "W dniu 07.01.2027 r. dziekanat dla studentów zagranicznych (p. 3.54A) będzie nieczynny.On 7 January 2027, International Students Office (room 3.54A) will be closed.",
+      "date": "2026-12-21",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zmiania-dyzuru-dziekanatu-studentow-zagranicznych",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-21T13:12:18.384Z"
+    },
     {
       "id": "anatomia-walki-projekcja-filmu-dom-studenta-oraz-dyskusja-z-rezyserem",
       "title": "Anatomia walki. Projekcja filmu „Dom studenta” oraz dyskusja z reżyserem",
@@ -1399,55 +1447,6 @@
       "date": "2026-10-22",
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/masz-to-we-krwi-trzecia-edycja-akcji-krwiodawstwa-na-unilodz",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "od-wynikow-badan-do-wdrozenia-rusza-rekrutacja-do-akademii-komercjalizacji",
-      "title": "Od wyników badań do wdrożenia. Rusza rekrutacja do Akademii Komercjalizacji",
-      "excerpt": "Wystartował nabór do Akademii Prawa Własności Intelektualnej, Komercjalizacji i Przedsiębiorczości Akademickiej. To program skierowany do osób studiujących i doktoryzujących się zainteresowanych…",
-      "date": "2026-10-22",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/od-wynikow-badan-do-wdrozenia-rusza-rekrutacja-do-akademii-komercjalizacji",
-      "faculties": [
-        "eksoc",
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "praktyki-studenckie-i-wolontariat-podczas-xx-edycji-festiwalu-puls-literatury-2026",
-      "title": "Praktyki studenckie i wolontariat podczas XX edycji Festiwalu Puls Literatury 2026",
-      "excerpt": "Dom Literatury w Łodzi oferuje studentkom i studentom możliwość odbycia praktyk studenckich oraz wolontariatu, a także zdobycia praktycznego doświadczenia w organizacji wydarzeń kulturalnych.",
-      "date": "2026-10-22",
-      "category": "Wydział Filologiczny",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/praktyki-studenckie-i-wolontariat-podczas-xx-edycji-festiwalu-puls-literatury-2026",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "czasowe-ograniczenie-dostepu-do-usosweb-i-portalu-pracowniczego",
-      "title": "Czasowe ograniczenie dostępu do USOSweb i Portalu Pracowniczego",
-      "excerpt": "W trosce o bezpieczeństwo systemów Uniwersytetu Łódzkiego i przechowywanych w nich danych zdecydowaliśmy o czasowym ograniczeniu dostępu do USOSweb i Portalu Pracowniczego. Oba serwisy będą dostępne…",
-      "date": "2026-10-21",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/czasowe-ograniczenie-dostepu-do-usosweb-i-portalu-pracowniczego",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "najlepsi-z-najlepszych-nagrody-rektora-dla-osob-studiujacych-na-ul-juz-przyznane",
-      "title": "Najlepsi z najlepszych. Nagrody Rektora dla osób studiujących na UŁ już przyznane",
-      "excerpt": "Poznaliśmy nazwiska 168 osób studiujących na Uniwersytecie Łódzkim, którzy otrzymali Nagrody Rektora. W tym gronie znalazła się liczna reprezentacja Wydziału Filologicznego.",
-      "date": "2026-10-21",
-      "category": "Wydział Filologiczny",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/najlepsi-z-najlepszych-nagrody-rektora-dla-osob-studiujacych-na-ul-juz-przyznane",
       "faculties": [
         "filolog"
       ],
