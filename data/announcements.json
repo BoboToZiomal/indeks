@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:48:13.330Z",
+  "updatedAt": "2026-12-22T20:27:57.207Z",
   "items": [
     {
       "id": "zamkniecie-budynku-wydzialu-filologicznego-ul-w-okresie-swiatecznym",
@@ -13,6 +13,18 @@
         "filolog"
       ],
       "firstSeen": "2026-12-22T12:48:13.317Z"
+    },
+    {
+      "id": "film-laczy-pokolenia-druga-edycja-warsztatow-miedzypokoleniowych-na-ul",
+      "title": "Film łączy pokolenia. Druga edycja warsztatów międzypokoleniowych na UŁ",
+      "excerpt": "Społeczna odpowiedzialność uczelni to także tworzenie przestrzeni do spotkań, dialogu i współpracy osób w różnym wieku. Przykładem takich inicjatyw jest cykl warsztatów filmowych „Studenci i seniorzy…",
+      "date": "2026-12-22",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/film-laczy-pokolenia-druga-edycja-warsztatow-miedzypokoleniowych-na-ul",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-21T13:12:18.384Z"
     },
     {
       "id": "filolog-na-swieta-boze-narodzenie-i-tet-jak-swietuje-sie-w-wietnamie",
@@ -49,18 +61,6 @@
         "filolog"
       ],
       "firstSeen": "2026-12-22T12:48:13.317Z"
-    },
-    {
-      "id": "film-laczy-pokolenia-druga-edycja-warsztatow-miedzypokoleniowych-na-ul",
-      "title": "Film łączy pokolenia. Druga edycja warsztatów międzypokoleniowych na UŁ",
-      "excerpt": "Społeczna odpowiedzialność uczelni to także tworzenie przestrzeni do spotkań, dialogu i współpracy osób w różnym wieku. Przykładem takich inicjatyw jest cykl warsztatów filmowych „Studenci i Seniorzy…",
-      "date": "2026-12-21",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/film-laczy-pokolenia-druga-edycja-warsztatow-miedzypokoleniowych-na-ul",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-12-21T13:12:18.384Z"
     },
     {
       "id": "filolog-na-swieta-boze-narodzenie-po-serbsku-debowe-galezie-iskry-i-szczesliwa-moneta",
