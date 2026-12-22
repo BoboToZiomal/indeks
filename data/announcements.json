@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T13:12:18.396Z",
+  "updatedAt": "2026-12-22T12:48:13.330Z",
   "items": [
+    {
+      "id": "zamkniecie-budynku-wydzialu-filologicznego-ul-w-okresie-swiatecznym",
+      "title": "Zamknięcie budynku Wydziału Filologicznego UŁ w okresie świątecznym",
+      "excerpt": "Informujemy, że w związku z przerwą świąteczną budynek Wydziału Filologicznego UŁ będzie wyłączony z użytkowania w okresie od 23 grudnia 2026 r. do 6 stycznia 2027 r.",
+      "date": "2026-12-23",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zamkniecie-budynku-wydzialu-filologicznego-ul-w-okresie-swiatecznym",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-22T12:48:13.317Z"
+    },
+    {
+      "id": "filolog-na-swieta-boze-narodzenie-i-tet-jak-swietuje-sie-w-wietnamie",
+      "title": "„Filolog na Święta”: Boże Narodzenie i Tet. Jak świętuje się w Wietnamie?",
+      "excerpt": "Kwitnące drzewka brzoskwiniowe, pieniądze na szczęście w czerwonych kopertach i zwyczaj odwiedzania nauczycieli. Jakie tradycje towarzyszą obchodom Nowego Roku Księżycowego w Wietnamie? Czym różnią…",
+      "date": "2026-12-22",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/filolog-na-swieta-boze-narodzenie-i-tet-jak-swietuje-sie-w-wietnamie",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-22T12:48:13.317Z"
+    },
+    {
+      "id": "your-voice-matters-jak-ci-sie-studiuje-na-ul-badanie-satysfakcji-i-doswiadczen-studentow-zagranicznych-ul-wypelnij-ankiete",
+      "title": "Drobne przypomnienie! Your Voice Matters! Jak Ci się studiuje na UŁ? Badanie satysfakcji i doświadczeń studentów zagranicznych UŁ, wypełnij ankietę!",
+      "excerpt": "Każdy ma swoją historię studiowania. Jedni dopiero poznają Uniwersytet Łódzki, inni zdążyli już znaleźć tu swoje miejsce. A jak wygląda Twoja?",
+      "date": "2026-12-22",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/your-voice-matters-jak-ci-sie-studiuje-na-ul-badanie-satysfakcji-i-doswiadczen-studentow-zagranicznych-ul-wypelnij-ankiete",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-17T11:46:16.473Z"
+    },
+    {
+      "id": "dyplom-w-wersji-elektronicznej-sprawdz-co-musisz-wiedziec",
+      "title": "Dyplom w wersji elektronicznej? Sprawdź, co musisz wiedzieć",
+      "excerpt": "Od 1 stycznia 2027 r. dyplomy ukończenia studiów będą wydawane przede wszystkim w formie elektronicznej. Zmiana dotyczy osób, które ukończą studia po 31 grudnia 2026 r. Nie oznacza to jednak…",
+      "date": "2026-12-21",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/dyplom-w-wersji-elektronicznej-sprawdz-co-musisz-wiedziec",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-22T12:48:13.317Z"
+    },
     {
       "id": "film-laczy-pokolenia-druga-edycja-warsztatow-miedzypokoleniowych-na-ul",
       "title": "Film łączy pokolenia. Druga edycja warsztatów międzypokoleniowych na UŁ",
@@ -63,6 +111,30 @@
       "firstSeen": "2026-12-14T09:00:01.835Z"
     },
     {
+      "id": "ksiegarnia-wydawnictwa-ul-przerwa-w-zakupach",
+      "title": "Księgarnia Wydawnictwa UŁ - przerwa w sprzedaży",
+      "excerpt": "Informujemy, że w związku z inwentaryzacją księgarnia internetowa Wydawnictwa UŁ nie prowadzi tymczasowo sprzedaży publikacji.",
+      "date": "2026-12-18",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/ksiegarnia-wydawnictwa-ul-przerwa-w-zakupach",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-22T12:48:13.317Z"
+    },
+    {
+      "id": "kultura-zaczyna-sie-od-was-co-dalej-zapraszamy-na-otwarte-spotkanie",
+      "title": "Kultura zaczyna się od Was. Co dalej? Zapraszamy na otwarte spotkanie!",
+      "excerpt": "Jakiej kultury brakuje na UŁ? Co chcielibyście tworzyć, w jakich wydarzeniach uczestniczyć i jakiego wsparcia potrzebujecie? Odpowiedzi na te pytania szukaliśmy w ankiecie „Badanie w ramach założeń do…",
+      "date": "2026-12-18",
+      "category": "Uniwersytet",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/kultura-zaczyna-sie-od-was-co-dalej-zapraszamy-na-otwarte-spotkanie",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-22T12:48:13.317Z"
+    },
+    {
       "id": "tref-z-hanysym-czyli-gra-o-jezyku-slaskim",
       "title": "Dziś w Bibliotece UŁ Tref z Hanysym, czyli gra o języku śląskim. Zapraszamy!",
       "excerpt": "Proponujemy Wam, żebyście oderwali się na chwilę od świątecznych przygotowań i przyszli do BUŁy na warsztaty o języku śląskim! Czekōmy na Wŏs z grōm, we kieryj bydziecie musieli zinterpretować krōtkõ…",
@@ -93,18 +165,6 @@
       "date": "2026-12-16",
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/co-laczy-nauke-i-swieta-grudniowe-sniadanie-prasowe-unilodz",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-12-17T11:46:16.473Z"
-    },
-    {
-      "id": "your-voice-matters-jak-ci-sie-studiuje-na-ul-badanie-satysfakcji-i-doswiadczen-studentow-zagranicznych-ul-wypelnij-ankiete",
-      "title": "Your Voice Matters! Jak Ci się studiuje na UŁ? Badanie satysfakcji i doświadczeń studentów zagranicznych UŁ, wypełnij ankietę!",
-      "excerpt": "Każdy ma swoją historię studiowania. Jedni dopiero poznają Uniwersytet Łódzki, inni zdążyli już znaleźć tu swoje miejsce. A jak wygląda Twoja?",
-      "date": "2026-12-16",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/your-voice-matters-jak-ci-sie-studiuje-na-ul-badanie-satysfakcji-i-doswiadczen-studentow-zagranicznych-ul-wypelnij-ankiete",
       "faculties": [
         "filolog"
       ],
@@ -1387,66 +1447,6 @@
       "date": "2026-10-26",
       "category": "Uniwersytet",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/wybory-uzupelniajace-do-wydzialowych-rad-samorzadu-studentow-uniwersytetu-lodzkiego-na-kadencje-2025-2027-2",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "wyklad-dziekanski-dewzrost-racjonalna-droga-do-dobrobytu-na-eksocu-ul",
-      "title": "Wykład dziekański „Dewzrost – racjonalna droga do dobrobytu” na EkSoc UŁ",
-      "excerpt": "Serdecznie zapraszamy na wykład dziekański zatytułowany „Dewzrost – racjonalna droga do dobrobytu”, który wygłosi Dr hab. Zofia Łapniewska, prof. UJ, ekonomistka feministyczna i ekologiczna, pracująca…",
-      "date": "2026-10-26",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/wyklad-dziekanski-dewzrost-racjonalna-droga-do-dobrobytu-na-eksocu-ul",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "chcesz-dzialac-w-kulturze-dolacz-do-wolontariatu-festiwalu-puls-literatury",
-      "title": "Chcesz działać w kulturze? Dołącz do wolontariatu Festiwalu Puls Literatury!",
-      "excerpt": "Interesujesz się literaturą, kulturą lub organizacją wydarzeń? Dom Literatury w Łodzi zaprasza osoby studiujące do współtworzenia XX edycji Festiwalu Puls Literatury 2026. To okazja, by zdobyć…",
-      "date": "2026-10-23",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/chcesz-dzialac-w-kulturze-dolacz-do-wolontariatu-festiwalu-puls-literatury",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "zycie-akademickie-krok-po-kroku-od-budowania-relacji-po-narzedzia-wspomagajace-nauke-bezplatne-warsztaty-dla-osob-studiujacych-i-doktoryzujacych-sie-na-unilodz",
-      "title": "Życie akademickie krok po kroku – od budowania relacji, po narzędzia wspomagające naukę. Bezpłatne warsztaty dla osób studiujących i doktoryzujących się na UniLodz",
-      "excerpt": "Chcesz lepiej odnaleźć się w środowisku akademickim? A może potrzebujesz dowiedzieć się jak skuteczniej organizować swoją naukę i pracę? Weź udział w bezpłatnych warsztatach online (w języku polskim i…",
-      "date": "2026-10-23",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/zycie-akademickie-krok-po-kroku-od-budowania-relacji-po-narzedzia-wspomagajace-nauke-bezplatne-warsztaty-dla-osob-studiujacych-i-doktoryzujacych-sie-na-unilodz",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "bezplatne-szkolenia-i-wsparcie-w-wejsciu-na-rynek-pracy",
-      "title": "Bezpłatne szkolenia i wsparcie w wejściu na rynek pracy - projekty \"Równy start do kariery 2\" i \"Nowy start V\"",
-      "excerpt": "Informujemy o możliwości zgłoszenia się do dwóch bezpłatnych projektów aktywizacyjnych współfinansowanych ze środków Unii Europejskiej: „Równy start do kariery 2” oraz „Nowy start V – aktywizacja…",
-      "date": "2026-10-22",
-      "category": "Wydział Ekonomiczno-Socjologiczny",
-      "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/bezplatne-szkolenia-i-wsparcie-w-wejsciu-na-rynek-pracy",
-      "faculties": [
-        "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "masz-to-we-krwi-trzecia-edycja-akcji-krwiodawstwa-na-unilodz",
-      "title": "Masz to we krwi! Trzecia edycja akcji krwiodawstwa na UniLodz",
-      "excerpt": "Czasem jeden poranek może znaczyć dla kogoś znacznie więcej, niż nam się wydaje. Kilkanaście minut, jeden gest i odrobina odwagi wystarczą, by dać komuś szansę na zdrowie, spokój, a nawet życie.…",
-      "date": "2026-10-22",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/masz-to-we-krwi-trzecia-edycja-akcji-krwiodawstwa-na-unilodz",
       "faculties": [
         "filolog"
       ],
