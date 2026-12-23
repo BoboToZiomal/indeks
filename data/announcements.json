@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:27:57.207Z",
+  "updatedAt": "2026-12-23T12:27:46.142Z",
   "items": [
+    {
+      "id": "polska-wigilia-dawniej-i-dzis-o-swiatecznych-zwyczajach-w-filologu-na-swieta",
+      "title": "Polska Wigilia dawniej i dziś. O świątecznych zwyczajach w „Filologu na Święta”",
+      "excerpt": "Kto przynosi prezenty na Kaszubach, a kto na Górnym Śląsku? Dlaczego przed wigilijną wieczerzą dmuchano na krzesła i czym dekorowano domy, zanim pojawiły się w nich choinki? W kolejnym odcinku…",
+      "date": "2026-12-23",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/polska-wigilia-dawniej-i-dzis-o-swiatecznych-zwyczajach-w-filologu-na-swieta",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-23T12:27:46.123Z"
+    },
+    {
+      "id": "swiateczne-spotkanie-przy-egzaminacyjnym-stole-zyczenia-dziekana-wydzialu-filologicznego-ul",
+      "title": "Świąteczne spotkanie przy egzaminacyjnym stole – życzenia Dziekana Wydziału Filologicznego UŁ",
+      "excerpt": "Szanowni Państwo, Drodzy Studenci, Pracownicy i Przyjaciele Wydziału Filologicznego, zbliżający się czas świąt Bożego Narodzenia to moment wyjątkowy – sprzyjający zatrzymaniu się, refleksji oraz…",
+      "date": "2026-12-23",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/swiateczne-spotkanie-przy-egzaminacyjnym-stole-zyczenia-dziekana-wydzialu-filologicznego-ul",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-23T12:27:46.123Z"
+    },
     {
       "id": "zamkniecie-budynku-wydzialu-filologicznego-ul-w-okresie-swiatecznym",
       "title": "Zamknięcie budynku Wydziału Filologicznego UŁ w okresie świątecznym",
@@ -64,7 +88,7 @@
     },
     {
       "id": "filolog-na-swieta-boze-narodzenie-po-serbsku-debowe-galezie-iskry-i-szczesliwa-moneta",
-      "title": "Filolog na Święta: Boże Narodzenie po serbsku. Dębowe gałęzie, iskry i szczęśliwa moneta",
+      "title": "„Filolog na Święta”: Boże Narodzenie po serbsku. Dębowe gałęzie, iskry i szczęśliwa moneta",
       "excerpt": "Dębowe drewno przynoszone z lasu, świąteczny chleb z ukrytą monetą i pierwszy gość, który ma zapewnić rodzinie szczęście na cały rok. O serbskich zwyczajach bożonarodzeniowych opowiada prof. Dalibor…",
       "date": "2026-12-21",
       "category": "Wydział Filologiczny",
@@ -1423,30 +1447,6 @@
       "date": "2026-10-26",
       "category": "Wydział Filologiczny",
       "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/palestine-cinema-days-w-lodzi-kolo-naukowe-filmoznawcow-ul-patronem-medialnym-wydarzenia",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "warsztatujemy-spotkania-dla-obecnych-i-przyszlych-nauczycieli",
-      "title": "WarsztatujeMY – spotkania dla obecnych i przyszłych nauczycieli",
-      "excerpt": "Jak uczyć i nauczyć: II edycja warsztatów dla obecnych oraz przyszłych nauczycieli i nauczycielek (neuroróżnorodność, edukacja w dobie AI, współczesne wyzwania w edukacji).",
-      "date": "2026-10-26",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/warsztatujemy-spotkania-dla-obecnych-i-przyszlych-nauczycieli",
-      "faculties": [
-        "filolog"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "wybory-uzupelniajace-do-wydzialowych-rad-samorzadu-studentow-uniwersytetu-lodzkiego-na-kadencje-2025-2027-2",
-      "title": "Wybory uzupełniające do Wydziałowych Rad Samorządu Studentów Uniwersytetu Łódzkiego na kadencję 2025 - 2027",
-      "excerpt": "WYDZIAŁ BIOLOGII I OCHRONY ŚRODOWISKAWAKATY – 5 LISTA WYBORCZA: Amelia DuszyńskaAmelia KopczackaWiktoria KołodziejHanna MasłochaGabriela PiechMichalina SiudowskaAgata WojtyszekWYDZIAŁ…",
-      "date": "2026-10-26",
-      "category": "Uniwersytet",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/wybory-uzupelniajace-do-wydzialowych-rad-samorzadu-studentow-uniwersytetu-lodzkiego-na-kadencje-2025-2027-2",
       "faculties": [
         "filolog"
       ],
