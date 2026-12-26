@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:27:46.142Z",
+  "updatedAt": "2026-12-26T11:46:49.692Z",
   "items": [
+    {
+      "id": "swieta-jak-z-filmu-dlaczego-co-roku-wracamy-do-tych-samych-historii",
+      "title": "Święta jak z filmu. Dlaczego co roku wracamy do tych samych historii?",
+      "excerpt": "Ubieranie choinki, dzielenie się opłatkiem, śpiewanie kolęd i wspólne oglądanie „Kevina samego w domu”. Kultura popularna na przestrzeni lat wzbogaciła Boże Narodzenie o nowe tradycje, a filmy…",
+      "date": "2026-12-26",
+      "category": "Wydział Filologiczny",
+      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/swieta-jak-z-filmu-dlaczego-co-roku-wracamy-do-tych-samych-historii",
+      "faculties": [
+        "filolog"
+      ],
+      "firstSeen": "2026-12-26T11:46:49.680Z"
+    },
     {
       "id": "polska-wigilia-dawniej-i-dzis-o-swiatecznych-zwyczajach-w-filologu-na-swieta",
       "title": "Polska Wigilia dawniej i dziś. O świątecznych zwyczajach w „Filologu na Święta”",
@@ -1437,18 +1449,6 @@
       "url": "https://www.eksoc.uni.lodz.pl/aktualnosci/szczegoly/zajecia-uzupelniajace-z-jezyka-niemieckiego",
       "faculties": [
         "eksoc"
-      ],
-      "firstSeen": "2026-11-06T09:06:41.435Z"
-    },
-    {
-      "id": "palestine-cinema-days-w-lodzi-kolo-naukowe-filmoznawcow-ul-patronem-medialnym-wydarzenia",
-      "title": "Palestine Cinema Days w Łodzi. Koło Naukowe Filmoznawców UŁ patronem medialnym wydarzenia",
-      "excerpt": "Od 2 do 4 listopada w Łodzi odbędzie się trzecia edycja Palestine Cinema Days – przeglądu filmowego poświęconego kinematografii palestyńskiej. Seanse zaplanowano w czterech lokalizacjach: Cyrku Pod…",
-      "date": "2026-10-26",
-      "category": "Wydział Filologiczny",
-      "url": "https://www.filolog.uni.lodz.pl/strefa-studenta/aktualnosci/szczegoly/palestine-cinema-days-w-lodzi-kolo-naukowe-filmoznawcow-ul-patronem-medialnym-wydarzenia",
-      "faculties": [
-        "filolog"
       ],
       "firstSeen": "2026-11-06T09:06:41.435Z"
     }
